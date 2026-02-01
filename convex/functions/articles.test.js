@@ -36,7 +36,10 @@ describe('Article Deletion Logic', () => {
             delete: vi.fn()
         };
         mockCtx = {
-            db: mockDb
+            db: mockDb,
+            auth: {
+                getUserIdentity: vi.fn().mockResolvedValue(null)
+            }
         };
         vi.clearAllMocks();
     });
@@ -146,7 +149,10 @@ describe('Multi-user Scenario', () => {
             delete: vi.fn()
         };
         mockCtx = {
-            db: mockDb
+            db: mockDb,
+            auth: {
+                getUserIdentity: vi.fn().mockResolvedValue(null)
+            }
         };
         vi.clearAllMocks();
     });
