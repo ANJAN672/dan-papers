@@ -2,7 +2,7 @@
 const { execSync } = require('child_process');
 const fs = require('fs');
 
-const SITE_URL = 'https://abundant-dove-973.convex.site';
+const SITE_URL = 'https://beaming-starfish-640.convex.site';
 
 try {
     console.log(`Setting SITE_URL to ${SITE_URL}...`);
